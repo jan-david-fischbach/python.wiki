@@ -25,7 +25,7 @@ conda activate playground
 mamba install python=3.10
 ```
 
-![mamba](https://github.com/jan-david-fischbach/python/assets/92856893/68f43abc-ad8f-4634-b720-fc03b7f9340f)
+![mamba](https://github.com/jan-david-fischbach/python/assets/92856893/54e32e9b-bfaf-497f-b906-63238f0488f2)
 
 ### Step 3: Install and run `cookiecutter`
 
@@ -35,11 +35,11 @@ cookiecutter gh:jan-david-fischbach/python
 ```
 Install:
 
-![pip](https://github.com/jan-david-fischbach/python/assets/92856893/92b070b7-4276-49aa-84b8-cac762fdf2a5)
+![pip](https://github.com/jan-david-fischbach/python/assets/92856893/a08290a8-f251-4235-ba4a-e3007fae39a7)
 
 and run:
 
-![cookie](https://github.com/jan-david-fischbach/python/assets/92856893/3f8e5f8d-1658-49b3-9d41-cf44014ab3d4)
+![cookie](https://github.com/jan-david-fischbach/python/assets/92856893/880c9691-8f96-44b1-a97c-de5e3474c61b)
 
 Use the browser URL of the repo for the `package_url` and the URL you'd use for cloning as the `gi_remote`.
 
