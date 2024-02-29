@@ -81,11 +81,13 @@ Yielding:
 ![33_tests_ui](https://github.com/jan-david-fischbach/python/assets/92856893/52270d7a-f614-4991-9d83-b8f659382351)
 ![34_fail](https://github.com/jan-david-fischbach/python/assets/92856893/6697548b-2abd-47c2-80cc-699bcecf6b0b)
 
-#### Let CI/CD work
+#### Enjoy CI/CD
 
 ![40_Warning](https://github.com/jan-david-fischbach/python/assets/92856893/bdd537a3-592f-4b42-baa0-38d39f73c427)
 ![41_warning-2](https://github.com/jan-david-fischbach/python/assets/92856893/917ee267-ec09-441f-a104-4c8af04f2dc1)
 ![42_Warning3](https://github.com/jan-david-fischbach/python/assets/92856893/dc1bf6be-946f-46dc-a41e-3d5ff9b96ed5)
 
+#### Enjoy automated documentation
+![99_docs](https://github.com/jan-david-fischbach/python/assets/92856893/26ae6c05-5d80-4941-8712-f4161e878de1)
 
 
