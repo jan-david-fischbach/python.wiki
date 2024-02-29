@@ -41,7 +41,7 @@ and run:
 
 ![cookie](https://github.com/jan-david-fischbach/python/assets/92856893/880c9691-8f96-44b1-a97c-de5e3474c61b)
 
-Use the browser URL of the repo for the `package_url` and the URL you'd use for cloning as the `gi_remote`.
+Use the browser URL of the repo for the `package_url` and the URL you'd use for cloning as the `git_remote`.
 
 ### Done
 When you go back to your repo it should now look like this:
